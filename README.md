@@ -1,6 +1,6 @@
 # Smriti Ranjan | 3D Developer Portfolio
 
-**Live site:** https://my-portfolio-peach-sigma-36.vercel.app/
+**[View my portfolio](https://my-portfolio-peach-sigma-36.vercel.app/)**
 
 An interactive portfolio built with Three.js, featuring a 3D cartoon
 version of me surrounded by the tools I work with.
